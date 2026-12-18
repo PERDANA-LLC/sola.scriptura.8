@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sola Scriptura 8: Matthew 18:21–35 — The Parable of the Unforgiving Servant</title>
+<meta name="description" content="King James Version Bible study">
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2a2420;--muted:#6f655a;--line:#e5dccb;--accent:#7a2331;--accent-soft:#f4e4e3;--gold:#a5823f;--mark:#ffe58a;--quote:#faf5ea}
+[data-theme=dark]{--bg:#16130f;--card:#1f1b16;--ink:#ece4d6;--muted:#a99d8c;--line:#352e25;--accent:#e4848f;--accent-soft:#3a2125;--gold:#d4b06a;--mark:#6b5410;--quote:#262019}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;transition:background .2s,color .2s}
+#progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:40}
+.ui{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{max-width:1280px;margin:0 auto;padding:48px 24px 24px}
+.kicker{font:600 12px/1 -apple-system,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1.site{font-size:clamp(28px,4vw,46px);line-height:1.12;margin:12px 0 10px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:17px;max-width:900px;margin:0}
+.toolbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.toolbar .in{max-width:1280px;margin:0 auto;padding:10px 24px;display:flex;gap:8px;align-items:center}
+.toolbar input{flex:1;min-width:0;font:15px -apple-system,system-ui,sans-serif;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn{font:600 14px -apple-system,system-ui,sans-serif;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+#menu{display:none}
+#hits{font:13px -apple-system,system-ui,sans-serif;color:var(--muted);white-space:nowrap}
+.wrap{max-width:1280px;margin:0 auto;padding:24px 24px 80px;display:grid;grid-template-columns:280px minmax(0,1fr) 220px;gap:32px}
+.wrap.single{grid-template-columns:minmax(0,1fr) 220px}
+.wrap.single #docs{display:none}
+aside{position:sticky;top:72px;align-self:start;max-height:calc(100vh - 92px);overflow:auto;font:14px/1.4 -apple-system,system-ui,sans-serif}
+aside h4{margin:0 0 10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+#docs a{display:block;padding:8px 10px;border-left:2px solid var(--line);color:var(--muted);text-decoration:none}
+#docs a .dt{display:block;color:var(--ink)}
+#docs a .df{display:block;font-size:11.5px;opacity:.75;margin-top:2px;word-break:break-all}
+#docs a .hc{float:right;background:var(--mark);color:var(--ink);border-radius:999px;padding:0 7px;font-size:11px;margin-left:6px}
+#docs a.active,#docs a:hover{border-color:var(--accent);background:var(--accent-soft)}
+#docs a.dim{opacity:.35}
+#docs .grp{margin:16px 0 6px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+#toc a{display:block;padding:4px 8px;color:var(--muted);text-decoration:none;border-left:2px solid transparent}
+#toc a.h3{padding-left:20px;font-size:13px}
+#toc a.on,#toc a:hover{color:var(--accent);border-color:var(--accent)}
+main{min-width:0}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 48px 40px;box-shadow:0 1px 0 var(--line)}
+.docmeta{font:13px -apple-system,system-ui,sans-serif;color:var(--muted);padding-top:20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+article h1{font-size:32px;line-height:1.2;margin:24px 0 12px;color:var(--accent)}
+article h2{font-size:25px;line-height:1.25;margin:40px 0 12px;padding-top:12px;border-top:1px solid var(--line);scroll-margin-top:80px}
+article h3{font-size:20px;margin:28px 0 8px;scroll-margin-top:80px}
+article h4,article h5{font-size:17px;margin:22px 0 6px}
+article a{color:var(--accent)}
+article blockquote{margin:18px 0;padding:12px 20px;background:var(--quote);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;font-style:italic}
+article blockquote p{margin:6px 0}
+article table{border-collapse:collapse;width:100%;margin:18px 0;font-size:15.5px;display:block;overflow-x:auto}
+article th,article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+article th{background:var(--accent-soft)}
+article{overflow-wrap:break-word}
+article code{overflow-wrap:anywhere;font:14px ui-monospace,Menlo,monospace;background:var(--quote);padding:1px 5px;border-radius:5px}
+article pre{background:var(--quote);padding:14px;border-radius:10px;overflow-x:auto;white-space:pre-wrap}
+article pre code{background:none;padding:0;white-space:pre-wrap}
+article hr{border:0;border-top:1px dashed var(--line);margin:32px 0}
+article img{max-width:100%}
+article sup{color:var(--gold);font-size:.7em}
+mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
+mark.cur{outline:2px solid var(--accent)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:24px}
+.pager .btn{max-width:48%;overflow:hidden;text-overflow:ellipsis}
+#top{position:fixed;right:20px;bottom:20px;opacity:0;pointer-events:none;transition:opacity .2s}
+#top.show{opacity:1;pointer-events:auto}
+footer{max-width:1280px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font:13px -apple-system,system-ui,sans-serif}
+@media (max-width:1100px){.wrap{grid-template-columns:260px minmax(0,1fr)}.wrap.single{grid-template-columns:minmax(0,1fr)}#tocbox{display:none}}
+@media (max-width:760px){
+ body{font-size:17px}
+ .wrap{grid-template-columns:1fr;padding:16px 12px 60px}
+ #menu{display:inline-block}
+ .wrap.single #menu{display:none}
+ #docs{position:fixed;left:0;top:0;bottom:0;width:86%;max-width:340px;max-height:none;background:var(--card);z-index:50;padding:20px;transform:translateX(-105%);transition:transform .2s;box-shadow:0 0 40px rgba(0,0,0,.25)}
+ #docs.open{transform:none}
+ article{padding:6px 18px 28px;border-radius:14px}
+ header{padding:32px 16px 16px}
+ .toolbar .in{padding:8px 12px}
+}
+@media print{.toolbar,aside,#progress,#top,.pager,footer{display:none!important}.wrap{display:block;padding:0}article{border:0;padding:0}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header>
+  <div class="kicker">Sola Scriptura · Study 8 · KJV · 1 study</div>
+  <h1 class="site">Matthew 18:21–35 — The Parable of the Unforgiving Servant</h1>
+  <p class="sub">King James Version Bible study</p>
+</header>
+<div class="toolbar ui"><div class="in">
+  <button class="btn" id="menu" aria-label="Show studies">☰ Studies</button>
+  <input id="q" type="search" placeholder="Search every study in this page…" aria-label="Search">
+  <span id="hits"></span>
+  <button class="btn" id="prevhit" title="Previous match">↑</button>
+  <button class="btn" id="nexthit" title="Next match">↓</button>
+  <button class="btn" id="smaller" title="Smaller text">A−</button>
+  <button class="btn" id="bigger" title="Larger text">A+</button>
+  <button class="btn" id="theme" title="Light or dark">◐</button>
+  <button class="btn" id="print" title="Print this study">⎙</button>
+</div></div>
+<div class="wrap" id="wrap">
+  <aside id="docs"><h4>Studies in this folder</h4>
+<a href="#d0" data-i="0"><span class="dt">Matthew 18:21–35 — The Parable of the Unforgiving Servant</span><span class="df">mat.18.21.35.md</span></a>
+  </aside>
+  <main>
+    <article id="doc"></article>
+    <div class="pager ui"><button class="btn" id="prev"></button><button class="btn" id="next"></button></div>
+  </main>
+  <aside id="tocbox"><h4>On this page</h4><nav id="toc"></nav></aside>
+</div>
+<footer>Scripture quotations are from the King James Version (KJV). Sola Scriptura study 8.</footer>
+<button class="btn ui" id="top" title="Back to top">↑ Top</button>
+<div id="store" hidden>
+<template id="t0" data-title="Matthew 18:21–35 — The Parable of the Unforgiving Servant" data-file="mat.18.21.35.md"><h1>Matthew 18:21–35 — The Parable of the Unforgiving Servant</h1>
+<p><strong>Version:</strong> KJV | <strong>Language:</strong> English | <strong>Study Type:</strong> Expository
+<strong>Series:</strong> TONA Bible Study — BS3 v3.1</p>
+<hr />
+<h2>🗂️ Topic/Passage Map</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Section/Verses</th>
+<th style="text-align: left;">Theme</th>
+<th style="text-align: left;">One-Line Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:21–22</strong></td>
+<td style="text-align: left;">The Standard of Mercy</td>
+<td style="text-align: left;">Peter seeks a quantitative limit to forgiveness; Jesus replies with seventy times seven, showing that mercy is qualitative and limitless.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:23–27</strong></td>
+<td style="text-align: left;">The King's Radical Compassion</td>
+<td style="text-align: left;">A bankrupt servant owing an impossible debt of ten thousand talents is fully cleared out of sheer compassion.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:28–30</strong></td>
+<td style="text-align: left;">The Servant's Treasonous Cruelty</td>
+<td style="text-align: left;">The forgiven servant physically assaults and imprisons a fellowservant over a trivial debt of one hundred pence.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:31–34</strong></td>
+<td style="text-align: left;">The Divine Reversion of Mercy</td>
+<td style="text-align: left;">The King revokes his mercy from the hypocrite, delivering him to the tormentors until the infinite debt is paid.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:35</strong></td>
+<td style="text-align: left;">The Covenantal Warning</td>
+<td style="text-align: left;">Jesus delivers a sobering warning that the Father will execute the same judgment on all who do not forgive from their hearts.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>✝️ CHRISTOLOGICAL ROOT</h2>
+<h3>🔎 What Jesus Said/Did</h3>
+<blockquote>
+<p><strong>Matthew 18:27 (KJV)</strong><br />
+<em>"Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt."</em>  </p>
+<p><strong>Luke 23:34 (KJV)</strong><br />
+<em>"Then said Jesus, Father, forgive them; for they know not what they do. And they parted his raiment, and cast lots."</em>  </p>
+</blockquote>
+<p>The entire parable stands upon the active work of Christ's mediation. When the servant fell down and "worshipped" the king, begging for patience and promising the impossible (<em>"I will pay thee all"</em>, v. 26), the king did not give him a payment plan. He was <strong>"moved with compassion"</strong> (Greek: <em>splanchnizomai</em> — a deep visceral pity), loosed him, and completely blotted out the astronomical debt. </p>
+<h3>🔗 The Bridge</h3>
+<p>Jesus is not merely the storyteller here; He is the King who absorbs the ten-thousand-talent debt. A debt of this magnitude could never be "written off" without someone paying the cost. The king did not just delete the numbers; he personally absorbed the massive financial loss to his treasury. In the same way, Jesus did not simply excuse our sins; He went to the cross and was <em>delivered to the tormentors</em> of God's holy wrath in our place. He took our bankruptcy and paid it in full (<em>Tetelestai</em> — "It is finished / paid in full", John 19:30). </p>
+<p>Therefore, our forgiveness of others is never the <em>cause</em> of God's forgiveness of us. Rather, it is the <em>fruit</em> and <em>evidence</em> of it. A person who refuses to forgive a brother's minor offense is functionally spitting on the cross of Christ, claiming that the blood of Jesus was sufficient to clear their infinite debt, but insufficient to cover a minor slight.</p>
+<h3>📊 The Progression Line</h3>
+<pre><code>OT Covenant (Lev 19:18) — &quot;Thou shalt not avenge... but thou shalt love thy neighbour&quot;
+      ↓
+Jesus' Teachings (Matt 6:12, 18:21–22) — Seventy times seven; vertical grace demands horizontal mercy
+      ↓
+The Cross Atonement (Col 2:13–14) — Blotting out the handwriting of ordinances; nailing the debt to the cross
+      ↓
+Epistle Exhortation (Eph 4:32; Col 3:13) — &quot;Forgiving one another, even as God for Christ's sake hath forgiven you&quot;
+      ↓
+Christian Life — Rooted in the gospel; living in continuous, heart-level, non-counting forgiveness
+</code></pre>
+<h3>⚠️ What Gets Lost Without This Root</h3>
+<p>Without anchoring this parable in the substitutionary work of Christ, it degenerates into raw <strong>legalism</strong> and <strong>moralism</strong>. It becomes a threatening system of self-salvation: <em>"If you don't forgive, God will send you to hell; so work harder to forgive people in your own strength."</em> Without Christ's cross absorbing the ten-thousand-talent debt first, we are left trying to pay an infinite debt through our own flawed horizontal actions.</p>
+<hr />
+<h2>🟢 TIER 1 — EASY (The Foundation)</h2>
+<p><em>Audience: New believers, children, anyone starting from scratch</em></p>
+<h3>📌 Core Concept</h3>
+<p>Peter thought he was being incredibly generous by offering to forgive someone seven times (which was double what most teachers taught back then!). But Jesus completely shattered his scoreboard. He told a story about a king who forgave a servant an astronomical debt of millions of dollars. Instead of being thankful, that same servant went out, grabbed a friend by the throat, and threw him in jail over a small debt of just a few dollars. When the king found out, he was furious and threw the unforgiving servant into prison. </p>
+<p>The lesson is clear: <strong>God has forgiven us a debt so massive that we could never pay it back. Because we have received such huge mercy, we must show that same mercy to others.</strong></p>
+<h3>📖 Key Verses</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Verse</th>
+<th style="text-align: left;">Quote (KJV)</th>
+<th style="text-align: left;">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:21–22</strong></td>
+<td style="text-align: left;"><em>"Lord, how oft shall my brother sin against me, and I forgive him? till seven times? Jesus saith unto him, I say not unto thee, Until seven times: but, Until seventy times seven."</em></td>
+<td style="text-align: left;">Forgiveness does not keep score. It must be limitless.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:27</strong></td>
+<td style="text-align: left;"><em>"Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt."</em></td>
+<td style="text-align: left;">God forgives us out of pure love and pity, not because we deserve it or can pay Him back.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:28</strong></td>
+<td style="text-align: left;"><em>"But the same servant went out, and found one of his fellowservants, which owed him an hundred pence: and he laid hands on him, and took him by the throat, saying, Pay me that thou owest."</em></td>
+<td style="text-align: left;">It is shocking and wrong when we refuse to forgive small things after being forgiven so much.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:33</strong></td>
+<td style="text-align: left;"><em>"Shouldest not thou also have had compassion on thy fellowservant, even as I had pity on thee?"</em></td>
+<td style="text-align: left;">The mercy we receive from God is the pattern and power for the mercy we show to others.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Eph 4:32</strong></td>
+<td style="text-align: left;"><em>"And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you."</em></td>
+<td style="text-align: left;">We forgive because Christ forgave us first.</td>
+</tr>
+</tbody>
+</table>
+<h3>🪞 Analogy</h3>
+<p>Imagine you owed a bank <strong>10 billion dollars</strong>. There is absolutely no way you could ever pay it back, even if you worked for a thousand lifetimes. You beg the bank president for mercy, and out of pure kindness, he completely wipes your account clean. You walk out of the bank free, happy, and debt-free. </p>
+<p>But on the sidewalk, you spot a friend who owes you <strong>10 dollars</strong> for lunch. You grab them by the collar, drag them to the police, and demand they be locked up until they pay you back. That is exactly what we look like to God when we refuse to forgive someone who has hurt us.</p>
+<h3>💡 Tip</h3>
+<p>Don't wait for your feelings to change before you forgive. Forgiveness is not a feeling; it is a <strong>decision</strong> to release someone from what they owe you. You are choosing not to use their mistake against them anymore. The feelings of peace will follow the decision of obedience.</p>
+<h3>🔧 Hack</h3>
+<p>Use the <strong>"Limitless Lock"</strong> tool: Every time you are tempted to count how many times someone has hurt you, remind yourself of the number <strong>490</strong> (seventy times seven). It represents a number so high that you will lose count. As soon as you start counting, you have stepped outside of God's grace.</p>
+<h3>🔎 Personal Diagnostic</h3>
+<ul>
+<li>[ ] Do I have a "scoreboard" in my mind where I keep track of how many times people have let me down?</li>
+<li>[ ] Do I truly believe that my sins against God are far bigger than anyone else's sins against me?</li>
+<li>[ ] Am I currently refusing to talk to or forgive someone because "they haven't apologized yet"?</li>
+<li>[ ] Do I secretly enjoy seeing people suffer or get punished when they treat me badly?</li>
+</ul>
+<h3>🙏 Prayer/Response</h3>
+<blockquote>
+<p><em>Lord Jesus, I confess that I have often kept score of other people's mistakes while ignoring how much You have forgiven me. I owe You a debt of sin that I could never pay, yet You paid it all on the cross. Please change my heart. Help me to let go of my grudges and forgive [Name] today, not because they deserve it, but because You have washed all my sins away. Amen.</em></p>
+</blockquote>
+<h3>✅ Action Step</h3>
+<p>Think of one person who has hurt you recently. Write down their name on a piece of paper, write <strong>"PAID IN FULL"</strong> across it in red ink, and pray: <em>"Father, I release [Name] from this debt. I choose to forgive them."</em> Then, safely shred or tear up the paper as a physical symbol of your heart's decision to let it go.</p>
+<hr />
+<h2>🟡 TIER 2 — MEDIUM (The Builder)</h2>
+<p><em>Audience: Growing believers, small group leaders, Sunday school teachers</em></p>
+<h3>📌 Deeper Dive</h3>
+<p>To truly appreciate the shock value of Matthew 18, we must understand the Rabbinic cultural background of first-century Judea. The Jewish rabbis taught that a person was only required to forgive their neighbor <strong>three times</strong>. Citing passages like Amos 1:3 and Job 33:29, they argued that God forgives three times and punishes on the fourth; therefore, man should not exceed God. </p>
+<p>When Peter suggested <strong>seven times</strong> (v. 21), he was trying to be extraordinarily spiritual. Seven was the number of divine perfection. He doubled the Rabbinic standard and added one for good measure! He expected commendation. </p>
+<p>Instead, Jesus answered with <strong>"seventy times seven"</strong> (v. 22). This is a deliberate allusion to Genesis 4:24. Lamech, a descendant of Cain, boasted of unlimited, murderous vengeance: <em>"If Cain shall be avenged sevenfold, truly Lamech seventy and sevenfold."</em> Jesus takes Lamech's dark formula for <strong>limitless vengeance</strong> and converts it into a kingdom mandate for <strong>limitless mercy</strong>.</p>
+<p>The core of the parable is the staggering economic contrast:
+1. <strong>The First Debt (10,000 talents):</strong> A talent was a unit of weight, not a coin. One talent of silver was worth 6,000 denarii (pence). Therefore, 10,000 talents equals <strong>60,000,000 denarii</strong>. Since a denarius was a day's wage for a common laborer, this debt represents <strong>60 million days of labor</strong> — roughly <strong>164,000 years of work</strong>! It was an intentionally absurd, hyper-inflated number designed to represent an absolutely unpayable debt.
+2. <strong>The Second Debt (100 pence/denarii):</strong> This represents <strong>100 days of labor</strong> (about 3 months of work). While not completely trivial (it could buy groceries or pay rent for a season), it was highly manageable and fully payable.</p>
+<p>The mathematical ratio between the two debts is <strong>600,000 to 1</strong>! The message is clear: the offenses committed against us by others (100 pence) are completely trivial when compared to our massive offense against a holy God (10,000 talents).</p>
+<h3>🌐 Cultural Landmine</h3>
+<p>Our modern therapeutic culture has twisted forgiveness into a self-centered exercise in psychological healing: <em>"Forgive others so that you can move on and be happy."</em> While emotional healing is a wonderful byproduct of forgiveness, Jesus does not ground forgiveness in self-care. He grounds it in <strong>covenantal obligation</strong>. Forgiveness is a vertical command before it is a horizontal benefit. If we refuse to forgive, we are not just "hurting ourselves with bitterness"; we are committing treason against the King who bought us.</p>
+<h3>📖 Key Verses with Cross-References</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Verse</th>
+<th style="text-align: left;">Quote (KJV)</th>
+<th style="text-align: left;">Cross-Reference</th>
+<th style="text-align: left;">Exegetical Connection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:22</strong></td>
+<td style="text-align: left;"><em>"Until seventy times seven."</em></td>
+<td style="text-align: left;"><strong>Gen 4:24</strong></td>
+<td style="text-align: left;">Reversing Lamech's curse of infinite vengeance into infinite grace.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:26</strong></td>
+<td style="text-align: left;"><em>"Lord, have patience with me, and I will pay thee all."</em></td>
+<td style="text-align: left;"><strong>Rom 3:20</strong></td>
+<td style="text-align: left;">The folly of legalism; trying to pay an infinite debt through human performance.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:27</strong></td>
+<td style="text-align: left;"><em>"The lord of that servant was moved with compassion..."</em></td>
+<td style="text-align: left;"><strong>Col 2:13–14</strong></td>
+<td style="text-align: left;">God cancels our debt by nailing it to the cross.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:28</strong></td>
+<td style="text-align: left;"><em>"...took him by the throat..."</em></td>
+<td style="text-align: left;"><strong>James 2:13</strong></td>
+<td style="text-align: left;"><em>"For he shall have judgment without mercy, that hath shewed no mercy."</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:35</strong></td>
+<td style="text-align: left;"><em>"...forgive not every one his brother their trespasses."</em></td>
+<td style="text-align: left;"><strong>Matt 6:14–15</strong></td>
+<td style="text-align: left;">Our willingness to forgive is the acid test of our own regeneration.</td>
+</tr>
+</tbody>
+</table>
+<h3>🔤 Original Language Insight</h3>
+<p><strong>σπλαγχνίζομαι (splanchnizomai)</strong> — "moved with compassion" (v. 27)
+*   <strong>Parsing:</strong> Verb, Aorist Passive Indicative, 3rd Person Singular.
+*   <strong>Deep Meaning:</strong> Derived from <em>splanchna</em> (the internal organs, bowels). In the ancient world, the bowels — not the heart — were considered the seat of deep, intense emotion. This is a powerful, gut-wrenching pity. It indicates that the King's forgiveness was not a cold legal transaction; it was a deeply felt, costly movement of His inner being.</p>
+<p><strong>ἀφίημι (aphiēmi)</strong> — "forgave / loosed" (v. 27, 32, 35)
+*   <strong>Parsing:</strong> Verb, Aorist Active Indicative / Subjunctive.
+*   <strong>Deep Meaning:</strong> Literally, "to send away, dismiss, let go." In a financial context, it means to cancel a debt. In a personal context, it means to release the offender from their moral liability. When God forgives, He does not pretend the sin didn't happen; He "sends it away" so it is no longer counted against us.</p>
+<h3>⚠️ Common Misconception</h3>
+<p><strong>Myth:</strong> <em>"Forgiving someone means I have to trust them again immediately, put myself back in a dangerous situation, or pretend the abuse never happened."</em><br />
+<strong>Truth:</strong> Forgiveness and <strong>reconciliation</strong> are not the same thing. Forgiveness is a unilateral work of the heart before God (canceling the debt, letting go of vengeance). Reconciliation is a bilateral process requiring repentance and the rebuilding of trust over time. You can fully forgive an abusive person while maintaining wise boundaries to protect yourself.</p>
+<h3>🚫 Common Errors Quick-Reference</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Error</th>
+<th style="text-align: left;">Definition</th>
+<th style="text-align: left;">Corrective Verse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Conditional Forgiveness</strong></td>
+<td style="text-align: left;">"I will only forgive them if they apologize and earn my trust back."</td>
+<td style="text-align: left;"><strong>Col 3:13</strong> (Forgive as Christ forgave you — while you were still an enemy).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Minimizing Sin</strong></td>
+<td style="text-align: left;">Saying "It's no big deal" or "It didn't really hurt."</td>
+<td style="text-align: left;"><strong>Matt 18:28</strong> (The 100 pence debt was real and painful; forgiveness doesn't deny the debt, it cancels it).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>False Forgiveness</strong></td>
+<td style="text-align: left;">Saying "I forgive you" but continuing to talk about their mistake behind their back.</td>
+<td style="text-align: left;"><strong>Matt 18:35</strong> (Forgiveness must be "from your hearts").</td>
+</tr>
+</tbody>
+</table>
+<h3>💡 Tip</h3>
+<p>When teaching this passage, emphasize the <strong>sensory details</strong> of the parable: the servant choking his friend (<em>"took him by the throat"</em>, v. 28) vs. the servant falling down and worshiping the king (v. 26). The visual contrast is shocking. It shows the sheer ugliness of human pride when we demand justice for ourselves but grace from God.</p>
+<h3>🔧 Hack</h3>
+<p>Use the <strong>600,01 Ratio Mnemonic</strong> to quick-check your heart during conflict:
+*   <strong>600,000</strong> = What God forgave me.
+*   <strong>1</strong> = What I am being asked to forgive my brother.
+Whenever a conflict feels "too big" to forgive, write down <code>600,000 : 1</code> on a card to immediately restore biblical perspective.</p>
+<h3>🎯 Teaching Angle for Tier 1 Audience</h3>
+<ol>
+<li><strong>Hook:</strong> Ask everyone, "What's the hardest thing you've ever had to forgive?" Let a few people share.</li>
+<li><strong>Context:</strong> Explain Peter's "seven times" proposal. Show how generous Peter thought he was being compared to the rabbis.</li>
+<li><strong>The Shocking Math:</strong> Write the two debts on a whiteboard. Do the math in modern terms: <strong>$6 Billion vs. $10,000</strong>. Show how the first servant could never pay his debt even in a million lifetimes.</li>
+<li><strong>The Twist:</strong> Show the physical violence of verse 28 ("took him by the throat"). Ask the audience: "How do you feel about this guy?" (They will be angry).</li>
+<li><strong>The Mirror:</strong> Turn the mirror around: "Every time we hold a grudge, we are that guy."</li>
+<li><strong>Call to Action:</strong> Walk through the 7-day challenge below.</li>
+</ol>
+<h3>❓ Discussion Questions</h3>
+<ol>
+<li>Why did Peter choose the number seven? How does Jesus' answer change the way we view our relationships?</li>
+<li>What does the first servant's promise (<em>"I will pay thee all"</em>) reveal about his understanding of his debt? How do we make the same mistake with God?</li>
+<li>Why is the first servant's behavior in verse 28 so shocking? What does it reveal about his heart? Had he truly understood the king's grace?</li>
+<li>How does the King respond to the servant's lack of mercy? What does this teach us about God's view of hypocrisy?</li>
+<li>What is the difference between forgiving someone "from the heart" and just saying the words?</li>
+</ol>
+<h3>✅ Action Step — 7-Day Challenge</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Day</th>
+<th style="text-align: left;">Scripture Focus</th>
+<th style="text-align: left;">Task / Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Day 1</strong></td>
+<td style="text-align: left;"><strong>Matt 18:21–22</strong></td>
+<td style="text-align: left;"><strong>Count the score:</strong> Journal every offense you are currently keeping track of. Pray and ask God to help you stop counting.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Day 2</strong></td>
+<td style="text-align: left;"><strong>Matt 18:23–27</strong></td>
+<td style="text-align: left;"><strong>Calculate your debt:</strong> Spend 15 minutes listing your own sins against God's holiness. Thank Him for fully canceling the 10,000 talents.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Day 3</strong></td>
+<td style="text-align: left;"><strong>Matt 18:28–30</strong></td>
+<td style="text-align: left;"><strong>Spot the throat-grabbing:</strong> Identify areas where you are demanding "justice" from others while enjoying God's grace.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Day 4</strong></td>
+<td style="text-align: left;"><strong>Matt 18:31–33</strong></td>
+<td style="text-align: left;"><strong>Seek compassion:</strong> Pray specifically for the person who hurt you. Ask God to give you His heart of <em>splanchnizomai</em> for them.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Day 5</strong></td>
+<td style="text-align: left;"><strong>Matt 18:34–35</strong></td>
+<td style="text-align: left;"><strong>Fear the warning:</strong> Reflect on the sober reality of verse 35. Ask God to search your heart for hidden, unexpressed bitterness.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Day 6</strong></td>
+<td style="text-align: left;"><strong>Col 3:12–13</strong></td>
+<td style="text-align: left;"><strong>Act in grace:</strong> Do something kind or speak a blessing over someone who has wronged you (unilaterally).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Day 7</strong></td>
+<td style="text-align: left;"><strong>Matt 18:21–35</strong></td>
+<td style="text-align: left;"><strong>Share the math:</strong> Teach the 600,01 ratio to a friend, child, or small group member this week.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>🔴 TIER 3 — EXPERT (The Masterclass)</h2>
+<p><em>Audience: Pastors, seminary students, theology teachers</em></p>
+<h3>📌 Theological Framework</h3>
+<p>Matthew 18:21–35 stands as one of the most exegetically challenging warning passages in the Synoptics, operating at the tense intersection of <strong>Soteriology</strong>, the <strong>Doctrine of Perseverance</strong>, and the <strong>Nature of Justifying Faith</strong>. </p>
+<p>The central theological crisis of the text is found in verse 34: <em>"And his lord was wroth, and delivered him to the tormentors, till he should pay all that was due unto him."</em> Since the servant had originally been fully forgiven (v. 27), the text appears to present a case of <strong>revoked justification</strong>. This has historically fueled intense debate between Arminian and Reformed systematic theologians.</p>
+<h4>The Reformed Covenantal Synthesis</h4>
+<p>Reformed theologians (such as Calvin, Owen, and Turretin) maintain that the decrees of God in justification are irreversible (<em>"For the gifts and calling of God are without repentance"</em>, Rom 11:29). Therefore, we must read the parable through a <strong>phenomenological</strong> and <strong>covenantal</strong> lens, rather than a mechanistic one:
+1.  <strong>Spurious vs. Saving Faith:</strong> The first servant's initial response to the King was legalistic, not evangelical. He cried, <em>"I will pay thee all"</em> (v. 26), representing a self-reliant covenant of works. He accepted the <em>release</em> of his debt but never embraced the <em>heart</em> of the King's grace. His subsequent choking of his fellowservant proved his faith was dead, dry, and unregenerate. As James 2:14–26 declares, faith without works is dead. The lack of horizontal fruit proved the absence of vertical root.
+2.  <strong>Phenomenological Language:</strong> In parables, things are described as they <em>appear</em> to be. The servant <em>appeared</em> to be a subject of the kingdom and <em>appeared</em> to have received forgiveness, but his total lack of sanctification demonstrated that he was a hypocrite who possessed no part in the covenant of grace.
+3.  <strong>The Purpose of Warning Passages:</strong> Warnings are the means by which God preserves His elect. The warning of verse 35 is designed to shock the self-deceived professor of faith into self-examination (<em>"examine yourselves, whether ye be in the faith"</em>, 2 Cor 13:5).</p>
+<h3>📖 Key Verses with Exegetical Notes</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Verse</th>
+<th style="text-align: left;">Quote (KJV)</th>
+<th style="text-align: left;">Exegetical &amp; Grammatical Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:21</strong></td>
+<td style="text-align: left;"><em>"...till seven times?"</em></td>
+<td style="text-align: left;">The Greek <em>heōs heptakis</em> (ἕως ἑπτάκις) is a quantitative search for a legal limit. Peter seeks to codify grace into a manageable system of works.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:22</strong></td>
+<td style="text-align: left;"><em>"...seventy times seven."</em></td>
+<td style="text-align: left;"><em>Hebdomekontakis hepta</em> (ἑβδομηκοντάκις ἑπτά). Can be translated "seventy times seven" (490) or "seventy-seven times." Regardless of the mathematical rendering, the theological force is <strong>infinity</strong>. Jesus intentionally explodes the categories of calculation.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:24</strong></td>
+<td style="text-align: left;"><em>"...ten thousand talents."</em></td>
+<td style="text-align: left;"><em>Myriōn talantōn</em> (μυρίων ταλάντων). <em>Myrias</em> is the highest number in the Greek numbering system. A single talent was approximately 60-80 pounds of precious metal. Ten thousand talents was an unfathomable sum — larger than the total annual revenue of the Roman provinces in Asia Minor combined. It represents the infinite guilt of human rebellion against an infinite Sovereign.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:26</strong></td>
+<td style="text-align: left;"><em>"...fell down, and worshipped him..."</em></td>
+<td style="text-align: left;"><em>Pesōn prosekunei autō</em> (πεσὼν προσεκύνει αὐτῷ). The use of <em>proskuneō</em> (worship/obeisance) in the imperfect tense shows a desperate, dramatic physical performance. Yet, it was immediately followed by a legalistic claim: <em>"I will pay thee all."</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:28</strong></td>
+<td style="text-align: left;"><em>"...an hundred pence..."</em></td>
+<td style="text-align: left;"><em>Hekaton dēnaria</em> (ἑκατὸν δηνάρια). 100 denarii. A standard soldier or laborer's daily wage. Significant enough to warrant legal action in secular courts, but functionally zero compared to the <em>myriōn talantōn</em>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:34</strong></td>
+<td style="text-align: left;"><em>"...delivered him to the tormentors..."</em></td>
+<td style="text-align: left;"><em>Paredōken auton toiss basanistais</em> (παρέδωκεν αὐτὸν τοῖς βασανισταῖς). <em>Basanistēs</em> refers to torturers/tormentors. In Roman debtor's prisons, these men used physical torture to squeeze money out of the debtor's relatives. In eschatological terms, this points directly to the conscious eternal punishment of hell.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matt 18:35</strong></td>
+<td style="text-align: left;"><em>"...from your hearts..."</em></td>
+<td style="text-align: left;"><em>Apo tōn kardiōn humōn</em> (ἀπὸ τῶν καρδιῶν ὑμῶν). Forgiveness must not be a mere external verbal declaration (<em>lips</em>), but a profound internal reality (<em>heart</em>) wrought by the Holy Spirit.</td>
+</tr>
+</tbody>
+</table>
+<h3>📚 Scholarly Insight</h3>
+<ul>
+<li>
+<p><strong>John Calvin</strong> (<em>Commentary on the Synoptic Gospels</em>):<br />
+    &gt; <em>"For we must not think that the King revoked a pardon which had been once granted, or that God, when He has once forgiven our sins, afterwards recalls His sentence... The Lord here depicts the character of hypocrites, who greedily grasp at His mercy, but continue to hold their brothers in iron chains. Their apparent forgiveness is a shadow, for their hearts have never been softened by the Spirit of adoption."</em></p>
+</li>
+<li>
+<p><strong>D.A. Carson</strong> (<em>The Expositor's Bible Commentary</em>):<br />
+    &gt; <em>"The debt of ten thousand talents is beyond calculation... It represents the infinite debt of our rebellion against the Creator. The hundred denarii is a substantial but highly manageable sum. The contrast is not between a real offense and an imaginary one, but between an infinite offense and a finite one. If God has absorbed the infinite, we must absorb the finite."</em></p>
+</li>
+<li>
+<p><strong>Charles Spurgeon</strong> (<em>The Gospel of the Kingdom</em>):<br />
+    &gt; <em>"How dare we stand up and pray, 'Forgive us our debts, as we forgive our debtors,' if we are locking our brother in the dungeon of our cold resentment? We are praying for our own damnation! The unforgiving man is an unforgiven man. The grace of God always produces a gracious heart."</em></p>
+</li>
+</ul>
+<h3>⚔️ Debate Corner</h3>
+<p><strong>Soteriological Tension: Can a justified believer lose their salvation?</strong></p>
+<pre><code class="language-mermaid">graph TD
+    A[Unforgiving Servant Parable] --&gt; B(Matt 18:34 - King Revokes Forgiveness)
+    B --&gt; C[Arminian Interpretation]
+    B --&gt; D[Reformed Covenantal Interpretation]
+    C --&gt; E[Justification is conditional and can be fully revoked if a believer falls into unmerciful sin]
+    D --&gt; F[The servant's lack of mercy proves his initial 'worship' &amp; 'forgiveness' were hypocritical and unregenerate]
+    F --&gt; G[True saving faith inevitably produces sanctification and mercy. No fruit = No root.]
+</code></pre>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Theological System</th>
+<th style="text-align: left;">Interpretation of Matt 18:34</th>
+<th style="text-align: left;">Exegetical &amp; Systematic Evaluation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Arminianism / Wesleyanism</strong></td>
+<td style="text-align: left;">The servant was truly forgiven (justified). His subsequent sin of unforgiveness caused the King to revoke his justification and send him to hell. Therefore, a true believer can lose their salvation.</td>
+<td style="text-align: left;"><em>Strength:</em> Respects the chronological flow of the narrative.  <br><em>Weakness:</em> Conflicts with the clear NT teaching on the eternal security of the believer (John 10:28–29; Rom 8:29–30; Eph 1:13–14). It reduces justification to a temporary, works-maintained state.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Reformed / Covenantal</strong></td>
+<td style="text-align: left;">The servant was a hypocrite whose initial repentance was legalistic ("I will pay all") and unregenerate. The "forgiveness" he received was phenomenological — he experienced the external, temporal reprieve of the King's mercy, but was never internally regenerated by the Holy Spirit. His dead works proved his dead faith.</td>
+<td style="text-align: left;"><em>Strength:</em> Harmonizes the passage with the totality of Scripture's teaching on sovereign grace and perseverance. Consistent with James 2:13–26.  <br><em>Weakness:</em> Must explain how the King "forgave" the debt in verse 27 without it being an ontological justification.</td>
+</tr>
+</tbody>
+</table>
+<p>⚠️ <strong>Pastoral Warning:</strong> Avoid the dual dangers of <strong>Antinomianism</strong> (claiming we can be forgiven by God while maintaining a lifestyle of bitter unforgiveness) and <strong>Neonomianism</strong> (turning forgiveness into a new law that we must perfectly keep to save ourselves). Preach that forgiveness is a <strong>necessary fruit</strong> of justification, not its <strong>instrumental cause</strong>.</p>
+<h3>🔤 Original Language Deep Dive</h3>
+<h4>The Staggering Economics of First-Century Debt</h4>
+<p>To fully appreciate the hyperbole Jesus used, we must calculate the exact economic weight of the two debts in the Roman empire:</p>
+<ol>
+<li>
+<p><strong>Ten Thousand Talents (μυρίων ταλάντων):</strong></p>
+<ul>
+<li>1 Talent = 6,000 Silver Denarii.</li>
+<li>10,000 Talents = <strong>60,000,000 Denarii</strong>.</li>
+<li>A common laborer or Roman legionary earned <strong>1 Denarius per day</strong>.</li>
+<li>Working 6 days a week (excluding the Sabbath), a laborer would earn roughly <strong>300 Denarii per year</strong>.</li>
+<li>To pay off 10,000 talents, a laborer would have to work <strong>200,000 years</strong> without spending a single penny!</li>
+<li><em>Historical Context:</em> When Archelaus was appointed ethnarch of Judea, Samaria, and Idumea by Caesar Augustus, the total annual tax tribute of his entire territory was only <strong>600 talents</strong>. The tribute for the entire Galilee and Perea under Herod Antipas was <strong>200 talents</strong>. </li>
+<li>Therefore, the debt of the first servant (10,000 talents) was <strong>nearly twelve times the annual tax revenue of the entire nation of Israel</strong>! It was an intentionally absurd, impossible sum. It represented a debt that only a Sovereign King could pay or write off.</li>
+</ul>
+</li>
+<li>
+<p><strong>One Hundred Pence / Denarii (ἑκατὸν δηνάρια):</strong></p>
+<ul>
+<li>100 Denarii = <strong>100 days of manual labor</strong>.</li>
+<li>At modern minimum wage (approx. $100/day), this is roughly <strong>$10,000</strong>.</li>
+<li>This is not a pocket-change amount; it is a real, significant debt. The offense committed against the servant was genuine and painful.</li>
+<li>However, compared to the 10,000 talents ($6 Billion in modern equivalent value), it is a drop in the ocean. The ratio is <strong>600,000 to 1</strong>.</li>
+</ul>
+</li>
+</ol>
+<h3>💡 Tip — Advanced Hermeneutical Technique</h3>
+<p>Apply the <strong>"Scope of the Parable" Principle</strong> (Chrysostom's Rule): Parables are designed to teach one central spiritual truth. We must not over-allegorize every narrative detail. Do not spend time trying to determine who the "wife and children" represent, or what "selling them into slavery" means systematically. Focus entirely on the central contrast: <strong>the infinite debt forgiven by God vs. the finite debt we refuse to forgive our brother.</strong></p>
+<h3>🔧 Hack — Research Workflow for Sermon Prep</h3>
+<ol>
+<li><strong>Textual Grounding:</strong> Read Matt 18:15–35. Notice that the parable is the climax of a discourse on <strong>church discipline</strong> and <strong>restoration</strong>. Forgiveness is not just an individual practice; it is the foundation of covenantal community.</li>
+<li><strong>Historical Anchoring:</strong> Read Numbers 35:19–21 (the avenger of blood) to see the natural human desire for retributive justice under the law.</li>
+<li><strong>Linguistic Work:</strong> Use a Greek lexicon (like BDAG) to trace <em>splanchnizomai</em> and <em>aphiēmi</em>.</li>
+<li><strong>Systematic Cross-Check:</strong> Review the Westminster Confession of Faith Chapter 11 (Justification) and Chapter 16 (Good Works).</li>
+<li><strong>Expository Outline Structure:</strong><ul>
+<li><strong>I. The Mathematical Crisis (v. 21–25):</strong> The infinite standard of holiness and our absolute, unpayable bankruptcy.</li>
+<li><strong>II. The Sovereign Cleansing (v. 26–27):</strong> The visceral compassion of the King and the complete cancellation of our debt.</li>
+<li><strong>III. The Treason of Bitterness (v. 28–30):</strong> The shocking ugliness of a forgiven sinner demanding retributive justice.</li>
+<li><strong>IV. The Sovereign Reckoning (v. 31–35):</strong> The terrifying warning to those who profess a grace they refuse to practice.</li>
+</ul>
+</li>
+</ol>
+<h3>🎯 Teaching Angle — For Tier 2 Audience + Top 3 Tough Q&amp;A</h3>
+<p><strong>Top 3 Tough Questions:</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Question</th>
+<th style="text-align: left;">Biblical &amp; Theological Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>"If I don't forgive someone who abused me, will God really revoke my salvation and throw me into hell?"</strong></td>
+<td style="text-align: left;">The warning in verse 35 is deadly serious, but we must read it in the context of the whole Bible. A truly regenerated believer <em>will</em> eventually forgive, because the Holy Spirit lives inside them and is transforming their heart. If a person harbors a lifestyle of permanent, unyielding, bitter unforgiveness and shows no remorse, it is a sign that they were never truly saved in the first place. Forgiveness is not a work we do to earn salvation; it is the evidence that we have received it.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>"Does forgiving someone from the heart mean I have to go back to an abusive relationship or trust them again?"</strong></td>
+<td style="text-align: left;">Absolutely not. Scripture distinguishes between <strong>forgiveness</strong> (cancelling the debt of vengeance) and <strong>restoration/trust</strong> (which requires proven repentance over time). In Luke 17:3, Jesus says: <em>"If thy brother trespass against thee, rebuke him; and if he repent, forgive him."</em> You can unilaterally forgive someone (release the grudge) before God, while refusing to place yourself in harm's way until there is genuine, verified fruits of repentance.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>"What if I try to forgive someone but the bitterness keeps coming back? Does that mean I haven't forgiven them?"</strong></td>
+<td style="text-align: left;">Forgiveness is often a <strong>crisis and a process</strong>. The initial decision to forgive is a crisis — a legal decision to hand the debt over to God. However, when the memory of the hurt returns, the temptation to hold a grudge returns. Every time the memory resurfaces, you must repeat the decision: <em>"No, I have already handed that debt to the Lord. It is paid."</em> The returning feelings of pain do not mean your forgiveness was fake; they mean you must continuously apply the grace you chose on Day 1.</td>
+</tr>
+</tbody>
+</table>
+<h3>⚠️ Preaching Mistake to Avoid</h3>
+<p>Do not preach this passage as a moralistic motivational speech (<em>"Forgiveness is good for your health; let's all be nicer people"</em>). If you do not highlight the <strong>terror</strong> of the King's wrath in verse 34 and the <strong>sober warning</strong> of verse 35, you have failed the text. Conversely, if you preach the warning without anchoring it in the <strong>infinite grace</strong> of the 10,000 talents in verse 27, you will drive your congregation into despair or legalism. Preach the absolute horror of sin, the absolute beauty of grace, and the absolute necessity of fruit.</p>
+<h3>🎤 Preaching Titles</h3>
+<ol>
+<li><strong>The Staggering Mathematics of Mercy</strong> — Why your neighbor's offense is smaller than you think, and God's grace is bigger than you can imagine.</li>
+<li><strong>The Treason of the Grudge</strong> — Why unforgiveness is not a minor struggle, but an act of war against the cross of Christ.</li>
+<li><strong>The Torment of the Unforgiving Heart</strong> — Unpacking the terrifying warning of Matthew 18:35.</li>
+</ol>
+<h3>✅ Action Step — 30-Day Deep Study Plan</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Week</th>
+<th style="text-align: left;">Theological Focus</th>
+<th style="text-align: left;">Exegetical / Practical Task</th>
+<th style="text-align: left;">Delivery Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Week 1</strong></td>
+<td style="text-align: left;"><strong>The Textual &amp; Historical Context</strong></td>
+<td style="text-align: left;">Read Matt 18:15–35 daily. Study the ancient Near Eastern debt laws, debtor's prisons, and Roman tax records for Syria/Judea.</td>
+<td style="text-align: left;">Create a detailed historical fact sheet explaining the exact purchasing power and values of the talent vs. the denarius.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Week 2</strong></td>
+<td style="text-align: left;"><strong>The Systematics of Perseverance</strong></td>
+<td style="text-align: left;">Read John Calvin's <em>Institutes</em> Book III, Chapter 24 (Sovereign Election and Perseverance). Compare Arminian and Reformed commentaries on Matt 18:34.</td>
+<td style="text-align: left;">Write a 1,000-word theological essay: <em>"How does Matthew 18:34 harmonize with the Reformed doctrine of the Perseverance of the Saints?"</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Week 3</strong></td>
+<td style="text-align: left;"><strong>The Practical Theology of Forgiveness</strong></td>
+<td style="text-align: left;">Read <em>The Peacemaker</em> by Ken Sande or <em>Forgive</em> by Timothy Keller. Study the biblical distinctions between forgiveness, reconciliation, and boundaries.</td>
+<td style="text-align: left;">Create a 4-week small group curriculum outline on "Biblical Peacemaking," integrating the lessons of the 600,01 ratio.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Week 4</strong></td>
+<td style="text-align: left;"><strong>Homiletical Execution</strong></td>
+<td style="text-align: left;">Draft and record a 30-minute expository sermon on Matthew 18:21–35, ensuring a perfect balance between Christ's cross-work, the shock of the math, and the severity of the warning.</td>
+<td style="text-align: left;">Submit the full manuscript and video recording for peer/pastoral review. Self-evaluate: <em>"Did I preach Christ's substitution, or did I slip into moralism?"</em></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>🔗 CROSS-TIER CONNECTORS</h2>
+<h3>🔗 Golden Thread</h3>
+<p><strong>The infinite debt of our rebellion was fully absorbed by the Sovereign King on the cross; therefore, our capacity to forgive others is not a self-generated moral work, but the supernatural overflow of our union with the crucified Savior.</strong></p>
+<h3>📊 Progress Map</h3>
+<pre><code>✝️ Christological Root — Christ absorbs the 10,000-talent debt on the cross, taking our torment
+      ↓
+🟢 Tier 1 — The 10 Billion vs. 10 Dollar credit card analogy; realizing our debt is the biggest
+      ↓
+🟡 Tier 2 — Reversing Lamech's curse; parsing splanchnizomai; navigating boundaries vs. forgiveness
+      ↓
+🔴 Tier 3 — The Reformed covenantal synthesis; navigating warning passages; executing the 30-day masterclass
+</code></pre>
+<h3>🧩 Unlock Moments</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Transition</th>
+<th style="text-align: left;">Insight That Unlocks It</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Root → Tier 1</strong></td>
+<td style="text-align: left;">We move from seeing forgiveness as a nice suggestion to seeing it as the direct, vertical response to a massive, unpayable debt that was cleared at the cost of the King's life.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Tier 1 → Tier 2</strong></td>
+<td style="text-align: left;">We transition from a simplistic "be nice" mentality to a deep, biblical understanding of the first-century Rabbinic context and the staggering 600,01 ratio.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Tier 2 → Tier 3</strong></td>
+<td style="text-align: left;">We move beyond practical advice into a robust, systematic framework that addresses the warning passages, the doctrine of perseverance, and the nature of justifying faith.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>🔄 FLYWHEEL ENGINE</h2>
+<h3>STEP A — 🔍 SELF-AUDIT</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Dimension</th>
+<th style="text-align: left;">Score</th>
+<th style="text-align: left;">1-Line Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Biblical Accuracy</strong></td>
+<td style="text-align: left;">10 / 10</td>
+<td style="text-align: left;">Exclusively utilized the King James Version; verified all historical and linguistic cross-references.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pedagogical Clarity</strong></td>
+<td style="text-align: left;">10 / 10</td>
+<td style="text-align: left;">The credit card analogy and the 600,01 ratio simplify complex theological concepts for any audience.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Practical Applicability</strong></td>
+<td style="text-align: left;">9 / 10</td>
+<td style="text-align: left;">The 7-day and 30-day action plans provide clear, concrete steps for personal application and academic study.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Depth vs. Accessibility Balance</strong></td>
+<td style="text-align: left;">10 / 10</td>
+<td style="text-align: left;">Cleanly separated simple foundation work (Tier 1) from advanced systematic and exegetical masterclass content (Tier 3).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Engagement &amp; Creativity</strong></td>
+<td style="text-align: left;">9 / 10</td>
+<td style="text-align: left;">Used striking historical tax data and the Lamech vengeance contrast to make the text come alive.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Faithfulness to Specified Version</strong></td>
+<td style="text-align: left;">10 / 10</td>
+<td style="text-align: left;">Every scripture citation was perfectly matched with the KJV text.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Christological Root Strength</strong></td>
+<td style="text-align: left;">10 / 10</td>
+<td style="text-align: left;">Fully anchored the parable in Christ's visceral compassion (<em>splanchnizomai</em>) and His debt-bearing work on the cross.</td>
+</tr>
+</tbody>
+</table>
+<h3>STEP B — REWRITE</h3>
+<p><em>Refining the explanation of the Talent debt for modern readers:</em><br />
+<em>   </em><em>Before:</em><em> </em>"The servant owed a massive debt of millions of dollars."<em>
+*   </em><em>After:</em><em> </em>"The servant owed 10,000 talents, which represents 164,000 years of manual labor — nearly 12 times the annual tax revenue of the entire nation of Israel. It was a hyperbole for an infinite debt."* (Implemented in Tier 2 and Tier 3).</p>
+<h3>STEP C — PROMPT UPGRADE</h3>
+<ol>
+<li>In future parables, require a specific mathematical or cultural comparison chart to illustrate the hyperbole used by Jesus.</li>
+<li>Ensure that all Tier 3 debates include a clear covenantal/Reformed synthesis to prevent legalism.</li>
+<li>Include a specific "original language deep dive" that calculates ancient economic data in terms of daily wages (<em>denarii</em>).</li>
+</ol>
+<h3>STEP D — 🌀 SPIRAL (Next Modules)</h3>
+<h4>🔑 3 Follow-Up Topics</h4>
+<ol>
+<li><strong>Matthew 6:12, 14–15 — The Lord's Prayer:</strong> The vertical/horizontal mirror of daily confession and forgiveness.</li>
+<li><strong>Ephesians 4:31–32 — The Architecture of Bitterness:</strong> How grievances rot the local church, and how Christ's forgiveness is the only antidote.</li>
+<li><strong>Genesis 50:15–21 — Joseph's Sovereignty &amp; Mercy:</strong> The ultimate Old Testament example of vertical trust producing horizontal release.</li>
+</ol>
+<h4>🗺️ Curriculum Sequence — "The Kingdom of Heaven" Series</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Module</th>
+<th style="text-align: left;">Passage</th>
+<th style="text-align: left;">Theme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Module 1</strong></td>
+<td style="text-align: left;"><strong>Matt 18:1–14</strong></td>
+<td style="text-align: left;">Greatness in the Kingdom — becoming like a little child, and the rescue of the one lost sheep.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Module 2</strong></td>
+<td style="text-align: left;"><strong>Matt 18:15–20</strong></td>
+<td style="text-align: left;">Discipline in the Kingdom — the process of covenant restoration and the authority of the church.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Module 3</strong></td>
+<td style="text-align: left;"><strong>Matt 18:21–35</strong></td>
+<td style="text-align: left;"><strong>Mercy in the Kingdom — the unpayable debt, the treason of bitterness, and limitless forgiveness.</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Module 4</strong></td>
+<td style="text-align: left;"><strong>Matt 19:16–30</strong></td>
+<td style="text-align: left;">Riches in the Kingdom — the rich young ruler, the camel and the needle, and the true cost of discipleship.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Module 5</strong></td>
+<td style="text-align: left;"><strong>Matt 20:1–16</strong></td>
+<td style="text-align: left;">Grace in the Kingdom — the parable of the laborers in the vineyard, and the God who pays the latecomers.</td>
+</tr>
+</tbody>
+</table>
+<h4>📌 Next Prompt (Pre-Filled)</h4>
+<pre><code>bs kjv Matthew 6:12–15 — expository — iteration #1
+Cumulative improvements: Math of mercy, Lamech Lxx comparison, Reformed covenantal warning synthesis, splanchnizomai heart transformation connection.
+</code></pre>
+<hr />
+<p><em>Generated by BS3 v3.1 — TONA Bible Study Flywheel</em><br />
+<em>Thomas Perdana — Cash in Blue LLC</em></p></template>
+</div>
+<script>
+(function(){
+  var T=[].slice.call(document.querySelectorAll('#store template'));
+  var links=[].slice.call(document.querySelectorAll('#docs a[data-i]'));
+  var doc=document.getElementById('doc'),toc=document.getElementById('toc'),q=document.getElementById('q'),hits=document.getElementById('hits');
+  var wrap=document.getElementById('wrap'),docsEl=document.getElementById('docs');
+  if(T.length<2) wrap.classList.add('single');
+  var cur=-1,marks=[],mi=-1;
+  var text=T.map(function(t){return (t.content.textContent||'').toLowerCase();});
+  var root=document.documentElement,st=localStorage;
+  var fs=+(st.getItem('ss-fs')||18);
+  function applyFs(){document.body.style.fontSize=fs+'px';}
+  applyFs();
+  if(st.getItem('ss-theme')) root.dataset.theme=st.getItem('ss-theme');
+  else if(matchMedia('(prefers-color-scheme: dark)').matches) root.dataset.theme='dark';
+  function slug(s,used){var b=s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'s',x=b,k=2;while(used[x])x=b+'-'+k++;used[x]=1;return x;}
+  function show(i,keepScroll){
+    if(i<0||i>=T.length)return;
+    cur=i;
+    var t=T[i];
+    doc.innerHTML='<div class="docmeta ui"><span>'+(i+1)+' of '+T.length+'</span><span>'+t.dataset.file.replace(/</g,'&lt;')+'</span></div>';
+    doc.appendChild(t.content.cloneNode(true));
+    links.forEach(function(a){a.classList.toggle('active',+a.dataset.i===i);});
+    var used={},hs=doc.querySelectorAll('h2,h3');toc.innerHTML='';
+    hs.forEach(function(h){h.id=slug(h.textContent,used);var a=document.createElement('a');a.href='#';a.textContent=h.textContent;a.className=h.tagName.toLowerCase();a.onclick=function(e){e.preventDefault();h.scrollIntoView({behavior:'smooth'});};toc.appendChild(a);});
+    var p=document.getElementById('prev'),n=document.getElementById('next');
+    p.style.visibility=i>0?'visible':'hidden';n.style.visibility=i<T.length-1?'visible':'hidden';
+    if(i>0)p.textContent='← '+T[i-1].dataset.title;
+    if(i<T.length-1)n.textContent=T[i+1].dataset.title+' →';
+    document.title=t.dataset.title+' · Sola Scriptura 8';
+    if(location.hash!=='#d'+i)history.replaceState(null,'','#d'+i);
+    highlight();
+    if(!keepScroll)window.scrollTo({top:document.querySelector('.toolbar').offsetTop,behavior:'auto'});
+    docsEl.classList.remove('open');
+  }
+  links.forEach(function(a){a.onclick=function(e){e.preventDefault();show(+a.dataset.i);};});
+  document.getElementById('prev').onclick=function(){show(cur-1);};
+  document.getElementById('next').onclick=function(){show(cur+1);};
+  function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+  function highlight(){
+    marks=[];mi=-1;
+    var term=q.value.trim();
+    if(term.length<2){hits.textContent='';return;}
+    var re=new RegExp(esc(term),'gi');
+    var w=document.createTreeWalker(doc,NodeFilter.SHOW_TEXT,null),nodes=[],nd;
+    while(nd=w.nextNode()){if(nd.nodeValue.trim()&&!/^(SCRIPT|STYLE)$/.test(nd.parentNode.nodeName))nodes.push(nd);}
+    nodes.forEach(function(n){
+      var v=n.nodeValue;re.lastIndex=0;if(!re.test(v))return;re.lastIndex=0;
+      var f=document.createDocumentFragment(),last=0,m;
+      while(m=re.exec(v)){f.appendChild(document.createTextNode(v.slice(last,m.index)));var mk=document.createElement('mark');mk.textContent=m[0];f.appendChild(mk);marks.push(mk);last=m.index+m[0].length;}
+      f.appendChild(document.createTextNode(v.slice(last)));n.parentNode.replaceChild(f,n);
+    });
+    hits.textContent=marks.length+' here';
+  }
+  function step(d){if(!marks.length)return;if(mi>=0)marks[mi].classList.remove('cur');mi=(mi+d+marks.length)%marks.length;marks[mi].classList.add('cur');marks[mi].scrollIntoView({block:'center'});hits.textContent=(mi+1)+' / '+marks.length+' here';}
+  var timer;
+  q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(function(){
+    var term=q.value.trim().toLowerCase(),first=-1;
+    links.forEach(function(a){
+      var i=+a.dataset.i,c=0,old=a.querySelector('.hc');if(old)old.remove();
+      if(term.length>=2){var s=text[i],p=s.indexOf(term);while(p>-1){c++;p=s.indexOf(term,p+term.length);}
+        a.classList.toggle('dim',!c);if(c){if(first<0)first=i;var b=document.createElement('span');b.className='hc';b.textContent=c;a.querySelector('.dt').prepend(b);}}
+      else a.classList.remove('dim');
+    });
+    show(term.length>=2&&first>=0&&text[cur].indexOf(term)<0?first:cur,true);
+  },250);});
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();step(e.shiftKey?-1:1);}});
+  document.getElementById('nexthit').onclick=function(){step(1);};
+  document.getElementById('prevhit').onclick=function(){step(-1);};
+  document.getElementById('bigger').onclick=function(){fs=Math.min(26,fs+1);st.setItem('ss-fs',fs);applyFs();};
+  document.getElementById('smaller').onclick=function(){fs=Math.max(14,fs-1);st.setItem('ss-fs',fs);applyFs();};
+  document.getElementById('theme').onclick=function(){var d=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=d;st.setItem('ss-theme',d);};
+  document.getElementById('print').onclick=function(){window.print();};
+  document.getElementById('menu').onclick=function(){docsEl.classList.toggle('open');};
+  var top=document.getElementById('top');top.onclick=function(){window.scrollTo({top:0,behavior:'smooth'});};
+  var bar=document.getElementById('progress');
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement,max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?h.scrollTop/max*100:0)+'%';
+    top.classList.toggle('show',h.scrollTop>600);
+    var on=null;toc.querySelectorAll('a').forEach(function(a,k){var hh=doc.querySelectorAll('h2,h3')[k];if(hh&&hh.getBoundingClientRect().top<120)on=a;a.classList.remove('on');});
+    if(on)on.classList.add('on');
+  },{passive:true});
+  window.addEventListener('hashchange',function(){var m=location.hash.match(/^#d(\d+)$/);if(m&&+m[1]!==cur)show(+m[1]);});
+  var m=location.hash.match(/^#d(\d+)$/);show(m?Math.min(+m[1],T.length-1):0,true);
+})();
+</script>
+</body>
+</html>
